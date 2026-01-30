@@ -1,0 +1,66 @@
+
+body {
+  margin: 0;
+}
+
+
+.contenedor {
+  display: flex;
+  height: 100vh;
+}
+
+
+.div001 {
+  flex: 1;
+  background-color: rgb(22, 175, 70); 
+  position: relative;
+}
+
+.div002 {
+  flex: 1;
+  background-color: rgb(175, 83, 22); 
+  position: relative;
+}
+
+
+.barra {
+  display: flex;
+  width: 50%;
+  height: 60px;
+  position: absolute;
+  gap: 10px;
+}
+
+
+.abajo {
+  bottom: 30px;
+  left: 30px;
+}
+
+.arriba {
+  top: 30px;
+  right: 30px;
+}
+
+
+.cuadro {
+  width: 60px;
+  height: 60px;
+}
+
+.verde {
+  background-color: rgb(22, 68, 175);
+}
+
+.rojo {
+  background-color: rgb(175, 22, 132);
+}
+
+
+.porcentaje {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+}
